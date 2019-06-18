@@ -8,6 +8,7 @@ bash <(curl -s -L https://git.io/v2ray.sh)
 > ubuntu/debian 系统安装 Curl 方法: `apt-get update -y && apt-get install curl -y`
 
 > centos 系统安装 Curl 方法: `yum update -y && yum install curl -y`
+
 安装好 curl 之后就能安装脚本了
 
 备注：安装完成后，输入 v2ray 即可管理 V2Ray
